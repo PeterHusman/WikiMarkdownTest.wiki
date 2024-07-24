@@ -1,2 +1,2 @@
 $$
-\text{Welcome to my experiment. \section{bwah}$$
+\text{Welcome to my experiment. \section{blah}}$$
